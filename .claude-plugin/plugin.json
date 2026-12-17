@@ -1,0 +1,15 @@
+{
+  "name": "resolve-delivery-qc",
+  "displayName": "Resolve Delivery QC",
+  "version": "0.1.0",
+  "description": "Pre-delivery QC for DaVinci Resolve Studio timelines (offline media, black gaps, flash frames, disabled clips, frame-rate mismatches, leftover review markers) and loudness / true-peak check of the rendered file. Read-only by default, never deletes.",
+  "author": {
+    "name": "ArvtekEarn",
+    "url": "https://github.com/ArvtekEarn"
+  },
+  "homepage": "https://github.com/ArvtekEarn/resolve-delivery-qc",
+  "repository": "https://github.com/ArvtekEarn/resolve-delivery-qc",
+  "license": "MIT",
+  "keywords": ["davinci-resolve", "video-editing", "qc", "loudness", "ebu-r128", "post-production"],
+  "skills": ["./skill/"]
+}

@@ -1,0 +1,54 @@
+name: Real Resolve test report
+description: You ran a skill on a real DaVinci Resolve Studio install. Tell us what happened.
+title: "Test report: <skill> on Resolve <version>"
+labels: ["test-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please run on a **copy** of a project. Don't paste anything private (client names, file paths you'd rather keep): describe it instead.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill
+      options:
+        - resolve-delivery-qc (this repo)
+        - I'd like to test the podcast multicam skill
+        - I'd like to test the vertical Shorts skill
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: macOS 15.2 (Apple Silicon) / Windows 11 / Rocky Linux 9
+    validations:
+      required: true
+  - type: input
+    id: resolve
+    attributes:
+      label: Resolve version
+      description: Help → About DaVinci Resolve. Studio is required for scripting since 21.1.
+      placeholder: DaVinci Resolve Studio 21.1.0 build 14
+    validations:
+      required: true
+  - type: textarea
+    id: footage
+    attributes:
+      label: Footage and timeline
+      description: Cameras, codecs, frame rate, length, number of tracks; for podcasts, how many cameras and microphones.
+      placeholder: 2 cameras, BRAW 25 fps, 48 min, separate Zoom H6 audio, timecode jam-synced
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command or what you asked Claude, what it reported, and what was right or wrong. Paste the report or error text if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else
+      description: For QC - the exact "Online Status" Resolve gave for an offline clip, and whether markers landed on the right frames.

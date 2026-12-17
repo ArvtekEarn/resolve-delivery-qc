@@ -1,0 +1,2099 @@
+{
+ "methods": {
+  "ColorGroup.GetClipsInTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ColorGroup.GetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ColorGroup.GetPostClipNodeGraph": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ColorGroup.GetPreClipNodeGraph": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ColorGroup.SetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.AnalyzeForIntellisearch": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.AnalyzeForSlate": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.ClearAudioClassification": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.ClearTranscription": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.Export": {
+   "changelog_21_1": true,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.GetClipList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.GetIsFolderStale": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.GetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.GetSubFolderList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.GetUniqueId": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.PerformAudioClassification": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.RemoveMotionBlur": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Folder.TranscribeAudio": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Gallery.CreateGalleryPowerGradeAlbum": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Gallery.CreateGalleryStillAlbum": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Gallery.GetAlbumName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Gallery.GetCurrentStillAlbum": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Gallery.GetGalleryPowerGradeAlbums": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Gallery.GetGalleryStillAlbums": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Gallery.SetAlbumName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Gallery.SetCurrentStillAlbum": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "GalleryStillAlbum.DeleteStills": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "GalleryStillAlbum.ExportStills": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "GalleryStillAlbum.GetLabel": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "GalleryStillAlbum.GetStills": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "GalleryStillAlbum.ImportStills": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "GalleryStillAlbum.SetLabel": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.ApplyArriCdlLut": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.ApplyGradeFromDRX": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.GetLUT": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.GetNodeCacheMode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.GetNodeLabel": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.GetNumNodes": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.GetToolsInNode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.ResetAllGrades": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.SetLUT": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.SetNodeCacheMode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Graph.SetNodeEnabled": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.AddSubFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.AppendToTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.AutoSyncAudio": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.CreateEmptyTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.CreateMulticamClip": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "MediaPool.CreateStereoClip": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.CreateTimelineFromClips": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.DeleteClipMattes": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.DeleteClips": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.DeleteFolders": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.DeleteTimelines": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.ExportMetadata": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.GetClipMatteList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.GetCurrentFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.GetRootFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.GetSelectedClips": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.GetTimelineMatteList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.GetUniqueId": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.ImportFolderFromFile": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.ImportMedia": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.ImportTimelineFromFile": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.MoveClips": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.MoveFolders": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.RefreshFolders": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.RelinkClips": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.SetCurrentFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.SetSelectedClip": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPool.UnlinkClips": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.AddFlag": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.AddMarker": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.AnalyzeForIntellisearch": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.AnalyzeForSlate": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.ClearAudioClassification": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.ClearClipColor": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.ClearFlags": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.ClearMarkInOut": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.ClearTranscription": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.DeleteMarkerAtFrame": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.DeleteMarkerByCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.DeleteMarkersByColor": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetAudioMapping": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetClipColor": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetClipProperty": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetFlagList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetMarkInOut": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetMarkerByCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetMarkerCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetMarkers": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetMediaId": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetMetadata": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetThirdPartyMetadata": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetTranscription": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.GetUniqueId": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.LinkFullResolutionMedia": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.LinkProxyMedia": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.MonitorGrowingFile": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.PerformAudioClassification": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.RemoveMotionBlur": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.ReplaceClip": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.ReplaceClipPreserveSubClip": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.SetAudioMapping": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.SetClipColor": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.SetClipProperty": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.SetMarkInOut": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.SetMetadata": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.SetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.SetThirdPartyMetadata": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.TranscribeAudio": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.UnlinkProxyMedia": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaPoolItem.UpdateMarkerCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaStorage.AddClipMattesToMediaPool": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaStorage.AddItemListToMediaPool": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaStorage.AddTimelineMattesToMediaPool": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaStorage.GetCloneStatus": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "MediaStorage.GetFileList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaStorage.GetMountedVolumeList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaStorage.GetSubFolderList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaStorage.RevealInStorage": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "MediaStorage.SetCloneToolSettings": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "MediaStorage.StartCloneMedia": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "MediaStorage.StopCloneMedia": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.AddColorGroup": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.AddRenderJob": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.ApplyFairlightPresetToCurrentTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.DeleteAllRenderJobs": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.DeleteColorGroup": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.DeleteProjectSettingsPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.DeleteRenderJob": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.DeleteRenderPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.ExportCurrentFrameAsStill": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.ExportProjectSettingsPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.GenerateSpeech": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetAudioRenderCodecs": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.GetAudioRenderFormats": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.GetColorGroupsList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetCurrentRenderFormatAndCodec": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetCurrentRenderMode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetCurrentTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetGallery": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetMediaPool": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetPresetList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": false
+  },
+  "Project.GetProjectSettingsPresetList": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.GetQuickExportRenderPresets": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetRenderCodecs": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetRenderFormats": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetRenderJobList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetRenderJobStatus": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetRenderPresetList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetRenderResolutions": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetSetting": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": false
+  },
+  "Project.GetSettings": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.GetTimelineByIndex": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetTimelineCount": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.GetUniqueId": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.ImportProjectSettingsPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.InsertAudioToCurrentTrackAtPlayhead": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.IsRenderingInProgress": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.LoadBurnInPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.LoadRenderPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.RefreshLUTList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.RenderWithQuickExport": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.ResetIntellisearchAnalysis": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.SaveAsNewRenderPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.SaveCurrentProjectSettingsAsNewPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.SetCurrentRenderFormatAndCodec": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.SetCurrentRenderMode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.SetCurrentTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.SetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.SetPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": false
+  },
+  "Project.SetProjectSettingsPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.SetQuickExportEnabledForRenderPreset": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.SetRenderSettings": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.SetSetting": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": false
+  },
+  "Project.SetSettings": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.StartRendering": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.StopRendering": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Project.UpdateProjectSettingsPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Project.UpdateRenderPreset": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "ProjectManager.ArchiveProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.CloseProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.CreateCloudProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.CreateFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.CreateProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.DeleteFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.DeleteProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.ExportProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.GetCurrentDatabase": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.GetCurrentFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.GetCurrentProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.GetDatabaseList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.GetFolderListInCurrentFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.GetProjectAttributesInCurrentFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.GetProjectLastModifiedTime": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "ProjectManager.GetProjectListInCurrentFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.GotoParentFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.GotoRootFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.ImportCloudProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.ImportProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.LoadCloudProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.LoadProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.OpenFolder": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.RestoreCloudProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.RestoreProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.SaveProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "ProjectManager.SetCurrentDatabase": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.DeleteBurnInPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.DeleteKeyboardPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.DeleteLayoutPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.DeleteUserPreferencesPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.DisableBackgroundTasksForCurrentResolveSession": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.EncryptDCTL": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.ExportBurnInPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.ExportKeyboardPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.ExportLayoutPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.ExportRenderPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.ExportUserPreferencesPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.Fusion": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetBurnInPresetList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetCurrentKeyboardPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.GetCurrentPage": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetCurrentProject": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.GetCurrentTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.GetFairlightPresets": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetGallery": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.GetKeyboardPresetList": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.GetKeyframeMode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetLayoutPresetList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetMediaPool": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.GetMediaStorage": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetProductName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetProjectManager": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetUserPreferencesPresetList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetVersion": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.GetVersionString": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.ImportBurnInPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.ImportKeyboardPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.ImportLayoutPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.ImportRenderPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.ImportUserPreferencesPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.IsStudio": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.LoadKeyboardPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.LoadLayoutPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.LoadUserPreferencesPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.OpenPage": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.Quit": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.SaveLayoutPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.SaveUserPreferencesPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.SetHighPriority": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Resolve.SetKeyframeMode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.UpdateLayoutPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Resolve.ValidateDCTL": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Timeline.AddMarker": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.AddTrack": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.AnalyzeDolbyVision": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.AutoAlignClips": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Timeline.ClearMarkInOut": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.ConvertTimelineToStereo": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.CreateCompoundClip": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.CreateFusionClip": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.CreateSubtitlesFromAudio": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.DeleteClips": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.DeleteMarkerAtFrame": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.DeleteMarkerByCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.DeleteMarkersByColor": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.DeleteTrack": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.DetectSceneCuts": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.DuplicateTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.Export": {
+   "changelog_21_1": true,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetCurrentClipThumbnailImage": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetCurrentTimecode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetCurrentVideoItem": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetEndFrame": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetIsTrackEnabled": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetIsTrackLocked": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetItemListInTrack": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetMarkInOut": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetMarkerByCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetMarkerCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetMarkers": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetMediaPoolItem": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetNodeGraph": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetNormalizeAudioModes": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Timeline.GetOutputBlanking": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Timeline.GetSelectedClips": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetSetting": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": false
+  },
+  "Timeline.GetSettings": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Timeline.GetStartFrame": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetStartTimecode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetTrackCount": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetTrackName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetTrackSubType": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetUniqueId": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GetVoiceIsolationState": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GrabAllStills": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.GrabStill": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.ImportIntoTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.InsertFusionCompositionIntoTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.InsertFusionGeneratorIntoTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.InsertFusionTitleIntoTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.InsertGeneratorIntoTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.InsertOFXGeneratorIntoTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.InsertTitleIntoTimeline": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.NormalizeAudioLevel": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Timeline.SetClipsLinked": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.SetCurrentTimecode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.SetMarkInOut": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.SetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.SetOutputBlanking": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Timeline.SetSetting": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": false
+  },
+  "Timeline.SetSettings": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "Timeline.SetStartTimecode": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.SetTrackEnable": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.SetTrackLock": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.SetTrackName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.SetVoiceIsolationState": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "Timeline.UpdateMarkerCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.AddFlag": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.AddFusionComp": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.AddMarker": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.AddTake": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.AddTransition": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.AddVersion": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.AssignToColorGroup": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.ClearClipColor": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.ClearFlags": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.CopyGrades": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.CreateMagicMask": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.DeleteFusionCompByName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.DeleteMarkerAtFrame": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.DeleteMarkerByCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.DeleteMarkersByColor": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.DeleteTakeByIndex": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.DeleteVersionByName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.ExportFusionComp": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.ExportLUT": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.FinalizeTake": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.FlattenMulticam": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetClipColor": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetClipEnabled": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetColorGroup": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetCurrentVersion": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetDuration": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetEnd": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetFades": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetFlagList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetFusionCompByIndex": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetFusionCompByName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetFusionCompCount": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetFusionCompNameList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetIsColorOutputCacheEnabled": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetIsFusionOutputCacheEnabled": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetLeftOffset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetLinkedItems": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetMarkerByCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetMarkerCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetMarkers": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetMediaPoolItem": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetNodeGraph": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetOutputBlanking": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetProperties": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetProperty": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": false
+  },
+  "TimelineItem.GetRightOffset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetSelectedTakeIndex": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetSourceAudioChannelMapping": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetSourceEndFrame": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetSourceEndTime": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetSourceStartFrame": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetSourceStartTime": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetSpeed": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetStart": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetStereoConvergenceValues": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetStereoLeftFloatingWindowParams": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetStereoRightFloatingWindowParams": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetTakeByIndex": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetTakesCount": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetTrackTypeAndIndex": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetType": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetUniqueId": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetUseTimelineForOutputBlanking": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetVersionNameList": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.GetVoiceIsolationState": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.ImportFusionComp": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.LoadBurnInPreset": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.LoadFusionCompByName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.LoadVersionByName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.PerformMulticamSmartSwitch": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.RegenerateMagicMask": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.RemoveFromColorGroup": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.RenameFusionCompByName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.RenameVersionByName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.ResetAllNodeColors": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.SelectTakeByIndex": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetCDL": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetClipColor": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetClipEnabled": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetColorOutputCache": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetFades": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetFusionOutputCache": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetName": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetOutputBlanking": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetProperties": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetProperty": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": false
+  },
+  "TimelineItem.SetSourceAudioChannelMapping": {
+   "changelog_21_1": true,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetSpeed": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetUseTimelineForOutputBlanking": {
+   "changelog_21_1": false,
+   "readme_2026_07": false,
+   "stub_21_1": true
+  },
+  "TimelineItem.SetVoiceIsolationState": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.SmartReframe": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.Stabilize": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.UpdateMarkerCustomData": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  },
+  "TimelineItem.UpdateSidecar": {
+   "changelog_21_1": false,
+   "readme_2026_07": true,
+   "stub_21_1": true
+  }
+ },
+ "sources": {
+  "changelog": "CHANGELOG.md 21.1, 1 Sep 2026",
+  "readme": "README.txt, Last Updated 24 Jul 2026",
+  "stub": "DaVinciResolveScript.pyi from Studio 21.1.0.14 (collected 9 Sep 2026)"
+ }
+}
